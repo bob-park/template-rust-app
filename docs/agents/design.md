@@ -14,7 +14,7 @@ related:
 
 ## Sources of truth
 
-1. [`docs/design/`](../design/) — the app's design system (currently `kraken-design.md`: purple brand, near-black text, cool gray neutrals, 12px radius, whisper-level shadows).
+1. [`docs/design/`](../design/) — the app's design system (currently `astryx-design.md`: neutral near-black accent, gray window + white cards, color only for status, 12px controls / 16px cards).
 2. The existing skeleton UI, which follows vee-app's look: settings tab bar, bordered section cards, label-left/control-right rows, segmented radio groups, switches, tinted buttons, Helvetica Neue at 13px.
 
 When the two disagree, ask the user. Do not invent a third style.
